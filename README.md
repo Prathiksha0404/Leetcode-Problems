@@ -19,6 +19,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0258-add-digits) |
@@ -50,6 +51,7 @@
 | [0046-permutations](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0088-merge-sorted-array) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
