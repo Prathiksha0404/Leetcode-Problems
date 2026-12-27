@@ -11,6 +11,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0412-fizz-buzz) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -202,6 +203,7 @@
 | [0234-palindrome-linked-list](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 ## Bit Manipulation
 |  |
