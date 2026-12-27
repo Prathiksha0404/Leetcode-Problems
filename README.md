@@ -69,6 +69,7 @@
 | [0724-find-pivot-index](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0867-transpose-matrix) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1512-number-of-good-pairs) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
