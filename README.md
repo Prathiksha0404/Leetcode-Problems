@@ -14,6 +14,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0443-string-compression) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -206,6 +207,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0443-string-compression](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/0443-string-compression) |
 | [1768-merge-strings-alternately](https://github.com/Prathiksha0404/Leetcode-Problems/tree/master/1768-merge-strings-alternately) |
 ## Bit Manipulation
 |  |
